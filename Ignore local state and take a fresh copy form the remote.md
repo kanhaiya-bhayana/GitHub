@@ -103,10 +103,3 @@ Since you said *“just take a fresh pull from my remote branch”*
 👉 **Yes, do the hard reset to remote**, but **create the backup branch first**.
 
 It’s clean, fast, and safe.
-
-If you want, tell me:
-
-* Are you continuing work on this branch?
-* Or just raising / updating a PR?
-
-I’ll suggest the best next step accordingly 👍
